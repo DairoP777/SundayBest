@@ -1,0 +1,20 @@
+﻿Estimate summary
+Upfront cost,Monthly cost,Total 12 months cost,Currency
+0,298.29999999999995,3579.60,USD
+,,* Includes upfront cost
+
+
+Detailed Estimate
+Group hierarchy,Region,Description,Service,Upfront,Monthly,First 12 months total,Currency,Status,Configuration summary
+SundayBest - Traditional AWS Architecture,US East (N. Virginia),SundayBest - VPC Networking,Public IPv4 Address,0,21.9,262.80,USD,,"Number of In-use public IPv4 addresses (6), Number of Idle public IPv4 addresses (0)"
+SundayBest - Traditional AWS Architecture,US East (N. Virginia),SundayBest - VPC Networking,Network Address Translation (NAT) Gateway,0,66.6,799.20,USD,,"Number of Regional NAT Gateways (1), Number of Availability Zones Regional NAT Gateways is active in (2), Number of NAT Gateways (0)"
+SundayBest - Traditional AWS Architecture,US East (N. Virginia),SundayBest - ElastiCache,Amazon ElastiCache,0,37.376,448.51,USD,,"Engine (Redis OSS), Cache Engine (Memcached), Pricing strategy (OnDemand), Nodes (0), Instance type (cache.r6gd.12xlarge), Utilization (On-Demand only) (100 %Utilized/Month), Cache Engine (Redis), Cache Node Type (Memory optimized), Pricing strategy (OnDemand), Instance type (cache.t4g.small), Cache Engine (Valkey), Nodes (2), Utilization (On-Demand only) (100 %Utilized/Month), Cache Node Type (Standard), Pricing strategy (OnDemand)"
+SundayBest - Traditional AWS Architecture,US East (N. Virginia),SundayBest - RDS MySQL,Amazon RDS for MySQL,0,98.77,1185.24,USD,,"Storage amount (20 GB), Storage for each RDS instance (General Purpose SSD (gp3)), Nodes (1), Instance type (db.t4g.medium), Utilization (On-Demand only) (100 %Utilized/Month), Deployment option (Multi-AZ), Pricing strategy (OnDemand)"
+SundayBest - Traditional AWS Architecture,US East (N. Virginia),SundayBest - EC2 Web Servers,Amazon EC2 ,0,67.136,805.63,USD,,"Tenancy (Shared Instances), Operating system (Linux), Workload (Consistent, Number of instances: 4), Advance EC2 instance (t3.small), Pricing strategy (On-Demand Utilization: 100 %Utilized/Month), Enable monitoring (disabled), EBS Storage amount (20 GB), DT Inbound: Not selected (0 TB per month), DT Outbound: Not selected (0 TB per month), DT Intra-Region: (0 TB per month)"
+SundayBest - Traditional AWS Architecture,US East (N. Virginia),SundayBest - S3 Storage,S3 Standard,0,0.46,5.52,USD,,"S3 Standard storage (10 GB per month), PUT, COPY, POST, LIST requests to S3 Standard (5000), GET, SELECT, and all other requests from S3 Standard (500000), Data returned by S3 Select (0 GB per month), Data scanned by S3 Select (0 GB per month)"
+SundayBest - Traditional AWS Architecture,US East (N. Virginia),SundayBest - CloudWatch Monitoring,Amazon CloudWatch,0,6.0475,72.57,USD,,"Number of mobile OTEL events and spans or spans per visit (70), Mobile sampling rate (1), Number of Metrics (includes detailed and custom metrics) (10), GetMetricData: Number of metrics requested (0), GetMetricWidgetImage: Number of metrics requested (0), Number of other API requests (0), Standard Logs: Data Ingested (5 GB), Expected Logs Data scanned (5 GB), Infrequent Access Logs Delivered to CloudWatch Logs (0 GB), Number of Dashboards (1), Number of Standard Resolution Alarm Metrics (5), Number of High Resolution Alarm Metrics (0), Number of composite alarms (0)"
+
+
+
+Acknowledgement
+"* AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services."

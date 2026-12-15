@@ -1,0 +1,20 @@
+﻿Estimate summary
+Upfront cost,Monthly cost,Total 12 months cost,Currency
+0,38.73,464.76,USD
+,,* Includes upfront cost
+
+
+Detailed Estimate
+Group hierarchy,Region,Description,Service,Upfront,Monthly,First 12 months total,Currency,Status,Configuration summary
+SundayBest - Serverless AWS Architecture,US East (N. Virginia),SundayBest - Lambda Backend,AWS Lambda,0,2.7,32.40,USD,,"Architecture (x86), Amount of ephemeral storage allocated (512 MB), Architecture (x86), Invoke Mode (Buffered), Number of requests (1000000 per month)"
+SundayBest - Serverless AWS Architecture,US East (N. Virginia),SundayBest - API Gateway,Amazon API Gateway,0,1,12.00,USD,,"HTTP API requests units (millions), Average size of each request (34 KB), REST API request units (millions), Cache memory size (GB) (None), WebSocket message units (thousands), Average message size (32 KB), Requests (1 per month)"
+SundayBest - Serverless AWS Architecture,US East (N. Virginia),SundayBest - DynamoDB Database,DynamoDB on-demand capacity,0,5.18,62.16,USD,,"Table class (Standard), Average item size (all attributes) (1 KB), Data storage size (20 GB)"
+SundayBest - Serverless AWS Architecture,US East (N. Virginia),SundayBest - S3 Object Storage,S3 Standard,0,1.27,15.24,USD,,"S3 Standard storage (50 GB per month), PUT, COPY, POST, LIST requests to S3 Standard (10000), GET, SELECT, and all other requests from S3 Standard (100000), Data returned by S3 Select (50 GB per month)"
+SundayBest - Serverless AWS Architecture,US East (N. Virginia),SundayBest - CloudFront CDN,Amazon CloudFront,0,19,228.00,USD,,"Data transfer out to internet (200 GB per month), Data transfer out to origin (0 GB per month), Number of requests (HTTPS) (2000000 per month)"
+SundayBest - Serverless AWS Architecture,US East (N. Virginia),,Amazon EventBridge,0,1,12.00,USD,,"Size of the payload (1 KB), Number of AWS management events (0 million per month), Number of AWS opt-in data events (0 million per month), Number of custom events (1 million per month), Number of partner events (0 million per month), Number of events delivered to another event bus (0 million per month), Number of events delivered to a service in the same account (1 million per month), Number of events delivered to a service in a different account (0 million per month), Number of invocations (0 million per month), Number of events (0 million per month), Number of replayed events (0 million per month), Number of requests (0 million per month), Number of events (0 million per month), Number of invocations (0 million per month)"
+SundayBest - Serverless AWS Architecture,US East (N. Virginia),SundayBest - CloudWatch Monitoring,Amazon CloudWatch,0,8.57,102.84,USD,,"Number of mobile OTEL events and spans or spans per visit (70), Mobile sampling rate (1), Number of Metrics (includes detailed and custom metrics) (10), GetMetricData: Number of metrics requested (0), GetMetricWidgetImage: Number of metrics requested (0), Number of other API requests (0), Number of vCPUs monitored by Database Insights (0 per hour), Number of Aurora Capacity Units (ACUs) monitored by Database Insights (0 per hour), Number of Aurora Capacity Units (ACUs) monitored by Database Insights (0 per hour), Standard Logs: Data Ingested (5 GB), Infrequent Access Logs: Data Ingested (0 GB), Standard Logs Delivered to CloudWatch Logs (5 GB), Infrequent Access Logs Delivered to CloudWatch Logs (0 GB), Expected Logs Data scanned (5 GB), Number of Dashboards (1), Number of Standard Resolution Alarm Metrics (5), Number of High Resolution Alarm Metrics (0), Number of composite alarms (0), Number of alarms defined with a Metrics Insights query (0), Average number of metrics scanned by each Metrics Insights query (0)"
+
+
+
+Acknowledgement
+"* AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services."
